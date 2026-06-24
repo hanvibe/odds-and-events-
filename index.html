@@ -7,6 +7,24 @@
     <script src="index.js" defer></script>
   </head>
   <body>
-    <div id="app"></div>
+    <h1>Odds and Events</h1>
+
+    <form id="numberForm">
+      <label for="numberInput">Add a number to the bank</label>
+      <input id="numberInput" type="number"/>
+      <button type="submit">Add number</button>
+      <button id="sortOneBtn" type="button">Sort 1</button>
+      <button id="sortAllBtn" type="button">Sort All</button>
+    </form>
+
+    <h2>Bank</h2>
+    <div id="Bank" class="box"></div>
+
+    <h2>Odds</h2>
+    <div id="Odds" class="box"></div>
+
+    <h2>Events</h2>
+    <div id="Evens" class="box"></div>
+
   </body>
 </html>
